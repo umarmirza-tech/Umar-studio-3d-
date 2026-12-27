@@ -1,0 +1,100 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-display: var(--font-outfit), ui-sans-serif, system-ui, sans-serif;
+  --font-sans: var(--font-jakarta), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-jetbrains), ui-monospace, SFMono-Regular, monospace;
+
+  --color-void: #050507;
+  --color-surface: #0b0b12;
+  --color-violet-glow: #8b5cf6;
+  --color-blue-electric: #3b82f6;
+  --color-muted: #a1a1aa;
+}
+
+:root {
+  color-scheme: dark;
+  --bg-primary: #050507;
+  --bg-secondary: #0b0b12;
+  --accent-purple: #8b5cf6;
+  --accent-blue: #3b82f6;
+  --text-primary: #ffffff;
+  --text-muted: #a1a1aa;
+}
+
+html {
+  background-color: #050507;
+  color: #ffffff;
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #050507;
+  color: #ffffff;
+  overflow-x: hidden;
+}
+
+@keyframes gradientShift {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+.animated-gradient-text {
+  background: linear-gradient(110deg, #ffffff 0%, #c4b5fd 28%, #8b5cf6 52%, #3b82f6 78%, #ffffff 100%);
+  background-size: 240% 240%;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  animation: gradientShift 9s ease-in-out infinite;
+}
+
+.glass-panel {
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.045) 0%, rgba(255, 255, 255, 0.018) 100%);
+  border: 1px solid rgba(255, 255, 255, 0.09);
+  box-shadow: 0 24px 60px -28px rgba(0, 0, 0, 0.75);
+}
+
+.glass-panel-hover {
+  transition: border-color 200ms cubic-bezier(0.16, 1, 0.3, 1),
+    background-color 200ms cubic-bezier(0.16, 1, 0.3, 1),
+    transform 200ms cubic-bezier(0.16, 1, 0.3, 1),
+    box-shadow 200ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.glass-panel-hover:hover {
+  border-color: rgba(139, 92, 246, 0.45);
+  box-shadow: 0 28px 70px -26px rgba(139, 92, 246, 0.22),
+    0 12px 30px -20px rgba(59, 130, 246, 0.18);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .animated-gradient-text {
+    animation: none;
+    background-position: 25% 50%;
+  }
+  .glass-panel-hover,
+  .glass-panel-hover:hover {
+    transition: none;
+    transform: none;
+  }
+}
+
+.subtle-grid {
+  background-image: linear-gradient(to right, rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+  background-size: 64px 64px;
+}
+
+.text-balance {
+  text-wrap: balance;
+}
