@@ -124,7 +124,7 @@ export default function ClothingDemo() {
         <div className="lg:col-span-7">
           <div className="relative aspect-[4/3] overflow-hidden rounded-3xl border border-black/10 shadow-xl">
             <Image
-              src="/images/demo-clothing.jpg"
+              src="/images/demo-clothing.svg"
               alt="Kalaa Looms Clothing Boutique"
               fill
               sizes="(max-width: 1024px) 100vw, 58vw"

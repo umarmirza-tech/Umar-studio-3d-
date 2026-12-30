@@ -68,7 +68,7 @@ export default function DentalDemo() {
         <div className="lg:col-span-6">
           <div className="relative aspect-[4/3] overflow-hidden rounded-3xl border border-[#0F1E2A]/10 shadow-xl">
             <Image
-              src="/images/demo-dental.jpg"
+              src="/images/demo-dental.svg"
               alt="CareAlign Modern Dental Clinic Suite"
               fill
               sizes="(max-width: 1024px) 100vw, 50vw"

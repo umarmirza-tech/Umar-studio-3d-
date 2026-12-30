@@ -79,7 +79,7 @@ export default function SalonDemo() {
           <div className="lg:col-span-6">
             <div className="relative aspect-[4/3] overflow-hidden rounded-3xl border border-[#D4AF37]/25 shadow-2xl">
               <Image
-                src="/images/demo-salon.jpg"
+                src="/images/demo-salon.svg"
                 alt="Noor Atelier Luxury Salon Interior"
                 fill
                 sizes="(max-width: 1024px) 100vw, 50vw"

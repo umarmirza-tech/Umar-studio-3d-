@@ -82,7 +82,7 @@ export default function HeroScene3D() {
     scene.fog = new THREE.FogExp2(0x050507, 0.085);
 
     const camera = new THREE.PerspectiveCamera(42, width / height, 0.1, 100);
-    camera.position.set(0, 0.15, 7.6);
+    camera.position.set(0, 0.15, 8.35);
 
     // Mandatory procedural studio environment map for PBR glass & metals
     const pmremGenerator = new THREE.PMREMGenerator(renderer);
@@ -110,6 +110,7 @@ export default function HeroScene3D() {
 
     // Root hero assembly group (composite multi-part sculptural object)
     const sculpture = new THREE.Group();
+    sculpture.scale.setScalar(0.88);
     scene.add(sculpture);
 
     const disposables: Array<{ dispose: () => void }> = [];
@@ -392,7 +393,7 @@ export default function HeroScene3D() {
   }, []);
 
   return (
-    <div className="relative flex h-[320px] w-full items-center justify-center sm:h-[420px] lg:h-[560px]">
+    <div className="relative flex h-[360px] w-full items-center justify-center sm:h-[460px] lg:h-[600px]">
       {/* Soft ambient halo behind canvas (never backdrop-blur over WebGL) */}
       <div
         aria-hidden="true"

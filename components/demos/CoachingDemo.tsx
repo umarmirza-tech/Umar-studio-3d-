@@ -58,7 +58,7 @@ export default function CoachingDemo() {
         <div className="lg:col-span-6">
           <div className="relative aspect-[4/3] overflow-hidden rounded-3xl border border-[#18221D]/10 shadow-xl">
             <Image
-              src="/images/demo-coaching.jpg"
+              src="/images/demo-coaching.svg"
               alt="Apex Scholars Coaching Institute Study Lounge"
               fill
               sizes="(max-width: 1024px) 100vw, 50vw"

@@ -120,7 +120,7 @@ export default function HeroSection() {
           initial={{ opacity: 0, scale: 0.94 }}
           animate={{ opacity: 1, scale: 1 }}
           transition={{ duration: 0.75, delay: 0.12, ease: [0.16, 1, 0.3, 1] }}
-          className="lg:col-span-5"
+          className="lg:col-span-5 min-w-0 overflow-visible"
         >
           <HeroScene3D />
         </motion.div>

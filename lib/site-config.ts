@@ -182,7 +182,7 @@ export const PORTFOLIO_PROJECTS: PortfolioProject[] = [
     category: 'Beauty & Lifestyle',
     summary:
       'Editorial hair & skincare showcase with interactive service menu filtering and instant WhatsApp appointment booking.',
-    image: '/images/demo-salon.jpg',
+    image: '/images/demo-salon.svg',
     accentHex: '#D4AF37',
     secondaryHex: '#2C2621',
     highlights: ['Service Menu', 'Appointment Booking', 'Bridal Packages'],
@@ -196,7 +196,7 @@ export const PORTFOLIO_PROJECTS: PortfolioProject[] = [
     category: 'Fitness & Wellness',
     summary:
       'High-energy strength studio site featuring day-by-day class schedules, membership plans, and a quick BMI calculator.',
-    image: '/images/demo-gym.jpg',
+    image: '/images/demo-gym.svg',
     accentHex: '#3B82F6',
     secondaryHex: '#0F172A',
     highlights: ['Class Schedule', 'Membership Plans', 'BMI Helper'],
@@ -210,7 +210,7 @@ export const PORTFOLIO_PROJECTS: PortfolioProject[] = [
     category: 'Education',
     summary:
       'Structured academic portal for JEE, NEET, and Foundation batches with course filtering and admission enquiry forms.',
-    image: '/images/demo-coaching.jpg',
+    image: '/images/demo-coaching.svg',
     accentHex: '#10B981',
     secondaryHex: '#0F241D',
     highlights: ['Course Filter', 'Batch Timings', 'Admission Form'],
@@ -224,7 +224,7 @@ export const PORTFOLIO_PROJECTS: PortfolioProject[] = [
     category: 'Food & Hospitality',
     summary:
       'Atmospheric fine-dining experience with interactive veg/non-veg dish menus and a live table reservation form.',
-    image: '/images/demo-restaurant.jpg',
+    image: '/images/demo-restaurant.svg',
     accentHex: '#F59E0B',
     secondaryHex: '#1F1610',
     highlights: ['Interactive Menu', 'Table Booking', 'Chef Specials'],
@@ -238,7 +238,7 @@ export const PORTFOLIO_PROJECTS: PortfolioProject[] = [
     category: 'Fashion & E-commerce',
     summary:
       'Minimalist fashion storefront with category tabs, size selectors, and a live interactive shopping bag drawer.',
-    image: '/images/demo-clothing.jpg',
+    image: '/images/demo-clothing.svg',
     accentHex: '#8B5CF6',
     secondaryHex: '#1A1822',
     highlights: ['Size Selector', 'Live Cart Drawer', 'WhatsApp Checkout'],
@@ -252,7 +252,7 @@ export const PORTFOLIO_PROJECTS: PortfolioProject[] = [
     category: 'Healthcare',
     summary:
       'Calm, trust-building clinic website with transparent treatment listings, patient FAQ accordions, and slot requests.',
-    image: '/images/demo-dental.jpg',
+    image: '/images/demo-dental.svg',
     accentHex: '#0EA5E9',
     secondaryHex: '#0C2029',
     highlights: ['Treatments Guide', 'Slot Booking', 'Clinic FAQ'],

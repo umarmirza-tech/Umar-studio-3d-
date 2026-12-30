@@ -108,7 +108,7 @@ export default function GymDemo() {
         <div className="lg:col-span-6">
           <div className="relative aspect-[4/3] overflow-hidden rounded-3xl border border-[#3B82F6]/30 shadow-2xl">
             <Image
-              src="/images/demo-gym.jpg"
+              src="/images/demo-gym.svg"
               alt="IronPulse Strength Gym Interior"
               fill
               sizes="(max-width: 1024px) 100vw, 50vw"
