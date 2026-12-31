@@ -69,7 +69,7 @@ export default function RestaurantDemo() {
         <div className="lg:col-span-6">
           <div className="relative aspect-[4/3] overflow-hidden rounded-3xl border border-[#F59E0B]/25 shadow-2xl">
             <Image
-              src="/images/demo-restaurant.svg"
+              src="/images/restaurant-interior.webp"
               alt="Zaffran Courtyard Fine Dining Table"
               fill
               sizes="(max-width: 1024px) 100vw, 50vw"

@@ -68,7 +68,7 @@ export default function DentalDemo() {
         <div className="lg:col-span-6">
           <div className="relative aspect-[4/3] overflow-hidden rounded-3xl border border-[#0F1E2A]/10 shadow-xl">
             <Image
-              src="/images/demo-dental.svg"
+              src="/images/dental-treatment-room.webp"
               alt="CareAlign Modern Dental Clinic Suite"
               fill
               sizes="(max-width: 1024px) 100vw, 50vw"
@@ -76,6 +76,15 @@ export default function DentalDemo() {
               className="object-cover"
               priority
             />
+            <div className="absolute bottom-3 right-3 z-10 h-[30%] w-[38%] overflow-hidden rounded-xl border-2 border-white shadow-xl sm:bottom-4 sm:right-4 sm:rounded-2xl">
+              <Image
+                src="/images/dental-clinic-interior.webp"
+                alt="Wide view of the modern dental clinic"
+                fill
+                sizes="(max-width: 768px) 38vw, 220px"
+                className="object-cover"
+              />
+            </div>
           </div>
         </div>
       </section>

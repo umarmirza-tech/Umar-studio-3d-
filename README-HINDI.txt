@@ -1,24 +1,36 @@
-UMAR STUDIO — FIXED NEXT.JS SOURCE PROJECT
+UMAR STUDIO — UPDATED PROJECT
 
-Is ZIP mein website ka proper Next.js folder structure restore kiya gaya hai.
+Is ZIP mein:
+- Clothing Store ke 6 alag product photos add ki gayi hain.
+- Clothing Store ke hero section mein boutique ki dono supplied photos hain.
+- Dental demo mein supplied clinic photos hain.
+- Baaki 6 demo pages aur main portfolio project files included hain.
 
-Fixes:
-1. Main homepage app/page.tsx add kiya.
-2. Demo pages app/demos/[slug]/page.tsx mein rakhe.
-3. Components, lib aur hooks ko sahi folders mein rakha.
-4. Chhe demo images ab project ke public/images folder mein local SVG files hain; external image host ki zaroorat nahi.
-5. 3D sculpture ka scale aur camera distance adjust kiya, taaki frame mein zyada space mile.
-6. Next.js image handling ko local SVG assets ke liye configure kiya.
+ANDROID / TERMUX SE UPDATE KARNE KE STEPS
+1) ZIP ko phone ke Download folder mein download karo.
+2) Termux kholo aur ye commands chalao:
 
-Deploy:
-- GitHub repository mein ZIP extract karke is project ke andar ki saari files/folders upload/push karein.
-- Netlify mein isi existing repository ko connect karein.
-- Branch: main
-- Build command: npm run build
-- Publish directory: .next
-- Netlify Next.js runtime ko automatically configure karta hai.
+termux-setup-storage
+cp /sdcard/Download/UMAR-STUDIO-UPDATED.zip ~/
+cd ~
+unzip -o UMAR-STUDIO-UPDATED.zip -d ~/
 
-Important:
-- Existing Netlify project ko delete mat karein.
-- Naya deploy publish hone ke baad hi live website check karein.
-- Is environment mein npm dependencies download nahi ho sakin, isliye final production build yahan run nahi ho paya. Netlify par build log check karna zaroori hai.
+3) Apne existing project folder mein updated files copy karo:
+
+cp -r ~/UMAR-STUDIO/. ~/umar-studio-project/
+cd ~/umar-studio-project
+
+4) GitHub par update bhejo:
+
+git add -A
+git commit -m "Update clothing and dental demo images"
+git push
+
+Agar commit par 'nothing to commit' aaye, to git push chalao.
+
+5) Netlify mein purane connected project ko hi rehne do. GitHub push ke baad Deploys tab kholo; auto deploy start hona chahiye. Deploy successful hone par purani website URL refresh karke check karo.
+
+IMPORTANT:
+- GitHub token chat mein ya kisi ko share mat karna. Agar git push password maange, GitHub username ke baad password field mein apna naya Personal Access Token paste karo. Token screen par type hota hua nahi dikhega.
+- Agar Netlify build fail ho, Deploys mein latest failed deploy ka log copy karke help lo. Publish/build settings ko bina zarurat change mat karna.
+- Ye project source files ka updated package hai. Is environment mein npm install network timeout hua, isliye production build ko successful test kehna sahi nahi hoga.

@@ -13,15 +13,16 @@ interface Product {
   price: number;
   fabric: string;
   tone: string;
+  image: string;
 }
 
 const PRODUCTS: Product[] = [
-  { id: 'p1', name: 'Draped Charcoal Wrap Jacket', category: 'Outerwear', price: 4890, fabric: 'Handloom Cotton-Wool', tone: 'from-[#2A2D34] to-[#17191E]' },
-  { id: 'p2', name: 'Ivory Structured Overshirt', category: 'Shirts', price: 2690, fabric: '100% Organic Linen', tone: 'from-[#EAE4D9] to-[#CFC7B9]' },
-  { id: 'p3', name: 'Indigo Pleated Tailored Trouser', category: 'Trousers', price: 3290, fabric: 'Natural Indigo Twill', tone: 'from-[#263C5A] to-[#162336]' },
-  { id: 'p4', name: 'Raw Silk Mandarin Tunic', category: 'Shirts', price: 3890, fabric: 'Textured Mulberry Blend', tone: 'from-[#413A34] to-[#24201C]' },
-  { id: 'p5', name: 'Stone Relaxed Linen Pant', category: 'Trousers', price: 2890, fabric: 'Breathable Belgian Weave', tone: 'from-[#C8C2B8] to-[#9E978D]' },
-  { id: 'p6', name: 'Midnight Architectural Blazer', category: 'Outerwear', price: 6490, fabric: 'Brushed Wool Blend', tone: 'from-[#1F2430] to-[#10131B]' },
+  { id: 'p1', name: 'Draped Charcoal Wrap Jacket', category: 'Outerwear', price: 4890, fabric: 'Handloom Cotton-Wool', tone: 'from-[#2A2D34] to-[#17191E]', image: '/images/clothing-product-black-wrap-jacket.webp' },
+  { id: 'p2', name: 'Ivory Structured Overshirt', category: 'Shirts', price: 2690, fabric: '100% Organic Linen', tone: 'from-[#EAE4D9] to-[#CFC7B9]', image: '/images/clothing-product-ivory-overshirt.webp' },
+  { id: 'p3', name: 'Indigo Pleated Tailored Trouser', category: 'Trousers', price: 3290, fabric: 'Natural Indigo Twill', tone: 'from-[#263C5A] to-[#162336]', image: '/images/clothing-product-indigo-trousers.webp' },
+  { id: 'p4', name: 'Raw Silk Mandarin Tunic', category: 'Shirts', price: 3890, fabric: 'Textured Mulberry Blend', tone: 'from-[#413A34] to-[#24201C]', image: '/images/clothing-product-ivory-kurta.webp' },
+  { id: 'p5', name: 'Stone Relaxed Linen Pant', category: 'Trousers', price: 2890, fabric: 'Breathable Belgian Weave', tone: 'from-[#C8C2B8] to-[#9E978D]', image: '/images/clothing-product-stone-linen-pants.webp' },
+  { id: 'p6', name: 'Midnight Architectural Blazer', category: 'Outerwear', price: 6490, fabric: 'Brushed Wool Blend', tone: 'from-[#1F2430] to-[#10131B]', image: '/images/clothing-product-navy-blazer.webp' },
 ];
 
 interface CartLine {
@@ -124,7 +125,7 @@ export default function ClothingDemo() {
         <div className="lg:col-span-7">
           <div className="relative aspect-[4/3] overflow-hidden rounded-3xl border border-black/10 shadow-xl">
             <Image
-              src="/images/demo-clothing.svg"
+              src="/images/clothing-store-front.webp"
               alt="Kalaa Looms Clothing Boutique"
               fill
               sizes="(max-width: 1024px) 100vw, 58vw"
@@ -132,6 +133,15 @@ export default function ClothingDemo() {
               className="object-cover"
               priority
             />
+            <div className="absolute bottom-3 right-3 z-10 h-[30%] w-[38%] overflow-hidden rounded-xl border-2 border-white shadow-xl sm:bottom-4 sm:right-4 sm:rounded-2xl">
+              <Image
+                src="/images/clothing-store-interior.webp"
+                alt="Second view of the modern clothing boutique"
+                fill
+                sizes="(max-width: 768px) 38vw, 220px"
+                className="object-cover"
+              />
+            </div>
           </div>
         </div>
       </section>
@@ -173,10 +183,16 @@ export default function ClothingDemo() {
                   key={item.id}
                   className="flex flex-col overflow-hidden rounded-2xl border border-black/10 bg-[#FAF9F6]"
                 >
-                  <div
-                    className={`relative flex aspect-[4/3] items-end bg-gradient-to-br p-5 ${item.tone}`}
-                  >
-                    <span className="font-mono text-[11px] uppercase tracking-wider text-white/90 drop-shadow">
+                  <div className={`relative flex aspect-[4/5] items-end overflow-hidden bg-gradient-to-br p-5 ${item.tone}`}>
+                    <Image
+                      src={item.image}
+                      alt={item.name}
+                      fill
+                      sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
+                      className="object-cover transition-transform duration-500 hover:scale-105"
+                    />
+                    <div className="absolute inset-0 bg-gradient-to-t from-black/75 via-black/20 to-black/5" />
+                    <span className="relative z-10 font-mono text-[11px] uppercase tracking-wider text-white drop-shadow">
                       {item.category} · {item.fabric}
                     </span>
                   </div>

@@ -58,7 +58,7 @@ export default function CoachingDemo() {
         <div className="lg:col-span-6">
           <div className="relative aspect-[4/3] overflow-hidden rounded-3xl border border-[#18221D]/10 shadow-xl">
             <Image
-              src="/images/demo-coaching.svg"
+              src="/images/coaching-classroom.webp"
               alt="Apex Scholars Coaching Institute Study Lounge"
               fill
               sizes="(max-width: 1024px) 100vw, 50vw"
@@ -66,6 +66,15 @@ export default function CoachingDemo() {
               className="object-cover"
               priority
             />
+            <div className="absolute bottom-3 right-3 z-10 h-[30%] w-[38%] overflow-hidden rounded-xl border-2 border-white shadow-xl sm:bottom-4 sm:right-4 sm:rounded-2xl">
+              <Image
+                src="/images/coaching-classroom-wide.webp"
+                alt="Modern coaching classroom interior"
+                fill
+                sizes="(max-width: 768px) 38vw, 220px"
+                className="object-cover"
+              />
+            </div>
           </div>
         </div>
       </section>
